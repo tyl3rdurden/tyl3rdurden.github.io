@@ -2,6 +2,9 @@
     "title": "Resume",
     "name": "startbootstrap-resume",
     "version": "6.0.2",
+    "engines": {
+        "node": ">=20.19.0"
+    },
     "scripts": {
         "build": "npm run clean && npm run build:pug && npm run build:scss && npm run build:scripts && npm run build:assets && npm run build:locales && npm run sync:root",
         "build:locales": "node scripts/build-localized-pages.js",
@@ -62,9 +65,10 @@
         "prettier": "2.1.2",
         "pug": "^3.0.3",
         "sass": "1.28.0",
-        "shelljs": "^0.8.5"
+        "shelljs": "0.10.0"
     },
     "overrides": {
-        "immutable": ">=4.3.9"
+        "immutable": ">=4.3.9",
+        "css-what": "8.1.0"
     }
 }

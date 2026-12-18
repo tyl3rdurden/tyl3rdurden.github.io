@@ -4,7 +4,7 @@ This repository builds a bilingual personal resume and project portfolio for Git
 
 ## Requirements
 
-- Node.js 20 and npm
+- Node.js 20.19 or newer and npm
 
 Run `npm ci` to install the dependencies from `package-lock.json`.
 
